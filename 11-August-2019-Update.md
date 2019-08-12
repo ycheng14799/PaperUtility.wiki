@@ -1,5 +1,3 @@
-# Paper Utility
-## 11 August 2019 Progress 
 Currently:
 * We collected crowdsource results for 14 out of 20 of our attributes (except 15.Physical Manipulation, 16.Feedback, 17.Privacy, 18.Security, 19.Accessibility, and 20.Cost)
 * We calculated the product preference rankings and absolute distance data for each attribute using the Bradley-Terry model
