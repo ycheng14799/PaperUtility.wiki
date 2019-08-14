@@ -47,4 +47,4 @@ We re-visualized our findings using a similar style for purposes of coherence. W
 ## Radar Chart
 ![radar](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/Radar.png?token=AIPBII44ESXFC37RCM3ETCK5LTPBY)
 ## Heat-map
-![heat-map](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/heatMaps.png?token=AIPBIIY6YQJJMQVKZFTIHWK5LTPCU)
+![heat-map](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/heatMaps.png?token=AIPBII2LTE2FKP43VXRO76S5LTPSC)
