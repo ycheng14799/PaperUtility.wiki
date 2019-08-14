@@ -44,15 +44,22 @@ We re-visualized our findings using a similar style for purposes of coherence. W
 We have one skewed data point that we verified as correct. We are not quite sure how to handle it from a visualization point of view.
 
 ## Bump Chart
+
 ## Categorical Strip Plot
 The following strip plot presents the BTL scale-ratio values of each product for each attribute. 
 ![strip plot](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallel.png?token=AIPBIIYJABSFHZ5B6CONEK25LTO7W)
+
 ## Radar Chart
 The following radar charts present attribute BTL scale-ratio values of each product. We present here one set of uncropped graphs and one set of cropped graphs. 
+
 ### Uncropped
 ![radar](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/Radar.png?token=AIPBII44ESXFC37RCM3ETCK5LTPBY)
+
 ### Cropped
 ![radar cropped](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/radarCrop.png?token=AIPBII5SP454WQNMZ5P5E3C5LTQRE)
+
 ## Heat-map
 The following graphs compare products for each attribute. The darker the color of a cell, the more positive votes its "row product" received when compared to its "column product". There are also more examples below.
 ![heat-map](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/heatMaps.png?token=AIPBII3AW2Q7OV7AWTKU7XK5LTQAC)
+
+# Outline
