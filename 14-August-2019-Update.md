@@ -33,6 +33,7 @@ It follows that our alternative hypothesis is: The difference between the predic
 
 We designated the significance level (alpha) as 0.05 before performing the test. 
 
-We found the p-values via firstly calculating a z-score. We found that all our p-values are greater than 0.05. Hence, we can not reject our null hypothesis, and therefore BTL fits our data well. 
+We found the p-values via firstly calculating a z-score. We found that all our p-values are greater than 0.05. Hence, we could not reject our null hypothesis. Thus BTL fits our data well. 
 
 # Re-visualization
+We re-visualized our findings using a similar style for coherence. 
