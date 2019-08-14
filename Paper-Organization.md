@@ -16,8 +16,15 @@ Introduce several pioneering and recent works
 ## Utility of Paper 
 # Phase 1: Workshop 
 Identification of paper products, understanding user expectations 
+## Method
+## Findings
 # Phase 2: Literature review 
 Identify different attributes of paper 
+## Method
+## Findings
 # Phase 3: Crowdsourcing 
 Assign a quantitative value for utility purposes
-# 
+## Method
+## Findings
+# Design Considerations
+# Discussion & Future Work 
