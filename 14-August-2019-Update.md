@@ -63,3 +63,4 @@ The following graphs compare products for each attribute. The darker the color o
 ![heat-map](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/heatMaps.png?token=AIPBII3AW2Q7OV7AWTKU7XK5LTQAC)
 
 # Outline
+Refer to the PDF document
