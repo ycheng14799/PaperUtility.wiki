@@ -1,6 +1,6 @@
 # Summary
 * We finished up crowd-sourcing for user preferences
-* We have used multiple common statistical methods to confirm that our data and usage of BTL is valid
+* We have used multiple common statistical methods to confirm that our data and usage of BTL are valid
 * We re-visualized our results to ensure a consistent aesthetic
 * We have come up with several outlines for how to convey our results in a meaningful manner. In other words, we have been thinking about how to tell our story.
 
@@ -22,3 +22,17 @@ Evaluating our responses using an agreement metric, across our surveys, we got a
 
 I think we should probably just report the Kappa Statistic, as that is by far a more commonly used metric (52055 citations).
 
+# Data Compatibility with BTL 
+To evaluate whether our data can be modeled using BTL, we calculated a p-value for our data. 
+
+We firstly made the following assumption: BTL fits our data well if it can predict the preference probabilities between any two products of our set. Let's call these two products prod_A and prod_B. Rephrasing: BTL performs well if the predicted probability P_pred(prod_A > prod_B) is close to the actual percentage of participants that picked prod_A over prod_B (denote P_actual(prod_A > prod_B)).
+
+With that assumption, we set our null hypothesis as follows: The difference between the predicted probabilities and the actual probabilies should equal to 0. 
+
+It follows that our alternative hypothesis is: The difference between the predicted probabilites and the actual probabilities is > 0. 
+
+We designated the significance level (alpha) as 0.05 before performing the test. 
+
+We found the p-values via firstly calculating a z-score. We found that all our p-values are greater than 0.05. Hence, we can not reject our null hypothesis, and therefore BTL fits our data well. 
+
+# Re-visualization
