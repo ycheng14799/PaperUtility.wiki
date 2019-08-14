@@ -8,4 +8,12 @@ We collected a total of 339 responses from workers on MTurk. The workers' respon
 # Evaluating the Quality of our Data
 We used two methods to evaluate the quality of the remaining data:
 1. The [Fleiss Kappa Statistic](http://www.wpic.pitt.edu/research/biometrics/Publications/Biometrics%20Archives%20PDF/395-1971%20Fleiss0001.pdf) 
-2. Using an [agreement](http://wolfcry.net/assets/papers/2005-Maximizing-the-Guessability-of-Symbolic-Input.pdf) metric commonly used in guessability studies
+2. Using an [agreement metric](http://wolfcry.net/assets/papers/2005-Maximizing-the-Guessability-of-Symbolic-Input.pdf) commonly used in guessability studies creating for user-defined gesture sets
+
+## The Fleiss Kappa Statistic
+Across our surveys, we got a mean Fleiss Kappa statistic of 0.611. According to [Landis & Koch](https://www.jstor.org/stable/2529310?seq=1#metadata_info_tab_contents), this implies a substantial agreement.
+
+This was the metric used by Andrew Horner to describe the quality of responses in ["The Correspondence of Music Emotion and Timbre in Sustained Musical Instrument Sounds"](researchgate.net/publication/286187365_The_Correspondence_of_Music_Emotion_and_Timbre_in_Sustained_Musical_Instrument_Sounds). The kappa statistics he provided for his data were substantially lower, ranging from 0.026 to 0.22 (for his different experiments). 
+
+# Agreement Metric from Guessability Studies 
+Evaluating our responses using an agreement metric, across our surveys, we got a mean score of 0.653. Like the Fleiss Kappa statistic, the agreement score can range from 0 to 1. Data with completely unique responses will have a score of 0, and data with complete agreement will have a score of 1. 
