@@ -36,12 +36,15 @@ We designated the significance level (alpha) as 0.05 before performing the test.
 We found the p-values via firstly calculating a z-score. We found that all our p-values are greater than 0.05. Hence, we could not reject our null hypothesis. Thus BTL fits our data well. 
 
 # Re-visualization
-We re-visualized our findings using a similar style for purposes of coherence. We decided to stick with the same 4 visualization methods:
+We re-visualized our findings using a similar style for purposes of coherence. We decided on using the 4 following visualization methods:
 * Bump Chart
-* Parallel Coordinates Chart
+* Categorical Strip Plot (previously Parallel Coordinates Chart)
 * Radar Chart
 * Heat-map 
 ## Bump Chart
-## Parallel Coordinates Chart
+## Categorical Strip Plot
+![strip plot](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallel.png?token=AIPBIIYJABSFHZ5B6CONEK25LTO7W)
 ## Radar Chart
+![radar](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/Radar.png?token=AIPBII44ESXFC37RCM3ETCK5LTPBY)
 ## Heat-map
+![heat-map](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/heatMaps.png?token=AIPBIIY6YQJJMQVKZFTIHWK5LTPCU)
