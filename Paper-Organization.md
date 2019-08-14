@@ -14,3 +14,10 @@ Introduce several pioneering and recent works
 ## Continued Use of Paper
 ## Augmented Reality as the binder between physical and digital 
 ## Utility of Paper 
+# Phase 1: Workshop 
+Identification of paper products, understanding user expectations 
+# Phase 2: Literature review 
+Identify different attributes of paper 
+# Phase 3: Crowdsourcing 
+Assign a quantitative value for utility purposes
+# 
