@@ -3,8 +3,10 @@
 * We have used multiple common statistical methods to confirm that our data and usage of BTL is valid
 * We re-visualized our results to ensure a consistent aesthetic
 * We have come up with several outlines for how to convey our results in a meaningful manner. In other words, we have been thinking about how to tell our story.
+
 # Data Collection 
 We collected a total of 339 responses from workers on MTurk. The workers' responses were first screened for consistency. We included duplicate questions to catch for random, unthoughtful answers. With the quality screening, we eliminated approximately 28% of the results. 
+
 # Evaluating the Quality of our Data
 We used two methods to evaluate the quality of the remaining data:
 1. The [Fleiss Kappa Statistic](http://www.wpic.pitt.edu/research/biometrics/Publications/Biometrics%20Archives%20PDF/395-1971%20Fleiss0001.pdf) 
@@ -15,5 +17,8 @@ Across our surveys, we got a mean Fleiss Kappa statistic of 0.611. According to 
 
 This was the metric used by Andrew Horner to describe the quality of responses in ["The Correspondence of Music Emotion and Timbre in Sustained Musical Instrument Sounds"](researchgate.net/publication/286187365_The_Correspondence_of_Music_Emotion_and_Timbre_in_Sustained_Musical_Instrument_Sounds). The kappa statistics he provided for his data were substantially lower, ranging from 0.026 to 0.22 (for his different experiments). 
 
-# Agreement Metric from Guessability Studies 
-Evaluating our responses using an agreement metric, across our surveys, we got a mean score of 0.653. Like the Fleiss Kappa statistic, the agreement score can range from 0 to 1. Data with completely unique responses will have a score of 0, and data with complete agreement will have a score of 1. 
+## Agreement Metric from Guessability Studies 
+Evaluating our responses using an agreement metric, across our surveys, we got a mean score of 0.653. Like the Fleiss Kappa Statistic, the agreement score can range from 0 to 1. Data with completely unique responses will have a score of 0, and data with complete agreement will have a score of 1. 
+
+I think we should probably just report the Kappa Statistic, as that is by far a more commonly used metric (52055 citations).
+
