@@ -9,3 +9,8 @@ Introduce several pioneering and recent works
 ## Introduce paper objectives 
 ## State contributions
 ## Define the report structure 
+# Related Works 
+## Paper products & digitalization
+## Continued Use of Paper
+## Augmented Reality as the binder between physical and digital 
+## Utility of Paper 
