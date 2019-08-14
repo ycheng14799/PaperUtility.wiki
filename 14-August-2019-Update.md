@@ -5,7 +5,7 @@
 * We have come up with several outlines for how to convey our results in a meaningful manner. In other words, we have been thinking about how to tell our story.
 
 # Data Collection 
-We collected a total of 339 responses from workers on MTurk. The workers' responses were first screened for consistency. We included duplicate questions to catch for random, unthoughtful answers. With the quality screening, we eliminated approximately 28% of the results. 
+We collected a total of 339 responses from workers on MTurk. The workers' responses were first screened for consistency. We included duplicate questions to catch for random, unthoughtful answers. With the quality screening, we eliminated approximately 41% of the results. 
 
 # Evaluating the Quality of our Data
 We used two methods to evaluate the quality of the remaining data:
