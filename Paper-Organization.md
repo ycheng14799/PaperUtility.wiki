@@ -19,6 +19,7 @@ Identification of paper products, understanding user expectations
 ## Method
 ## Findings
 # Phase 2: Literature review 
+To capture the design space of augmented paper products, we decided to perform a systematic review of novel augmented paper technologies in the HCI field. From a total of 113 publications we were able to identify the common mediums used for augmented paper and extract 20 dimensions defining its utility.
 ## Method
 ## Findings
 # Phase 3: Crowdsourcing 
