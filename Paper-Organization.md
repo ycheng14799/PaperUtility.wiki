@@ -39,7 +39,8 @@ We wanted to reveal how common paper products perform for each attribute in our 
 ## Method
 To the end of quantitatively measuring user preferences for various paper products in the context of the different attributes defined in our framework, we designed and published a series of surveys on Amazon's Mechanical Turk. All in all, we published twenty different surveys, one for each attribute in our framework that we wanted participants to evaluate our twelve common paper products against. 
 
-Each survey consisted of an instructions page that introduces the participant to the attribute that they are supposed to evaluate various paper products against (INCLUDE SCREENSHOT), a consent form, several demographics questions, and a total of 70 questions asking the participant to perform pairwise comparisons between products. The 70 questions include 4 duplicate questions for response quality checking. 
+Each survey consisted of an instructions page that introduces the participant to the attribute that they are supposed to evaluate various paper products against (INCLUDE SCREENSHOT), a consent form, several demographics questions, and a total of 70 questions asking the participant to perform pairwise comparisons between products (INCLUDE SCREENSHOT). The 70 questions include 4 duplicate questions for response quality checking. To control for question order bias, we shuffle the questions for each participant. We also shuffle the order in which the product options are presented to the participant within each pairwise comparison. 
+
 
 ## Findings
 # Design Considerations
