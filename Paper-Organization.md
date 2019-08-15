@@ -29,7 +29,7 @@ We firstly searched for articles that featured the the term "augmented paper" an
 
 The methodology we used to review the collection of eligible documents we assembled is as follows. All documents initially were logged in an excel file. For each article, we first noted the paper product used by the authors as part of their proposed prototype. For instance, reviewing [Affinity Lens, Subramanyam, Drucker, and Adar], we recorded that the paper product that the work intended to augment was sticky-notes. We then identified the different attributes of a particular product that the authors sought to preserve and the attributes that the authors sought to enhance. In [Affinity Lens, Subramanyam, Drucker, and Adar], the authors sought to preserve the tangibility of the sticky-note, while enhancing its findability by incorporating a search by text function. This process of reviewing all the documents was performed by all authors of the paper to control for individual biases. Any inconsistencies were resolved via discussion. Lastly, we organized the attributes we distilled into a coherent framework describing paper utility. 
 
-Overall, we reviewed 113 papers. In the following section, we will present our findings about the sort of paper products current researchers are working with and compare our findings to our initial workshop results. We will also present the design space we synthesized from our literature review. 
+Overall, we reviewed 113 papers. In the following section, we will present our findings about the sort of paper products current researchers are working with and compare our findings to our initial workshop results. We will also present the framework of paper utility we synthesized from our literature review. 
 
 ## Findings
 
