@@ -19,7 +19,6 @@ Identification of paper products, understanding user expectations
 ## Method
 ## Findings
 # Phase 2: Literature review 
-Identify different attributes of paper 
 ## Method
 ## Findings
 # Phase 3: Crowdsourcing 
