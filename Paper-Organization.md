@@ -54,7 +54,7 @@ To control the quality of the data we received, we screened the responses for in
 
 We measured the level of agreement among the remaining survey responses with an overall Fleiss Kappa statistic [Measuring Nominal Scale Agreement Among Many Raters, Fleiss]. The Fleiss Kappa of our data was calculated at 0.611, indicating a substantial strength of agreement [The Measurement of Observer Agreement for Categorical Data, Landis and Koch].
 
-# Calculating a Preference Score
+### Calculating a Preference Score
 We wanted a single 
 
 ## Findings
