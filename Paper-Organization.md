@@ -37,8 +37,8 @@ From this chart, we can figure out that the workshop and the literature paper ha
 In this section, we present the design space we defined for the utility of augmented paper products. We organize the attributes we distilled from our literature review using the utility function defined in [Utility of Human-Computer Interactions, Toomim, Kriplean, Portner, and Landay]. We separate our attributes into the categories of task, interface, and context. 
 
 Figure 1. Design space of augmented paper. We identified 20 attributes that together determine the utility of an augmented paper device.
-![Design Space](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/DesignSpace.png?token=AIPBIIYD3PTBLOVCXIDUDNK5L2AZM)\
-
+![Design Space](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/DesignSpace.png?token=AIPBIIYD3PTBLOVCXIDUDNK5L2AZM)
+<br>
 ### Task
 #### Interaction
 ##### Range of Content Input
