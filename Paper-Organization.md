@@ -42,31 +42,50 @@ Figure 1. Design space of augmented paper. We identified 20 attributes that toge
 ### Task
 #### Interaction
 ##### Range of Content Input
+The number of different user input modes
 ##### Information Navigation
 ###### Information Exploration
+The ability to view, examine, and understand an information space. 
 ###### Information Organization
+The ability to rearrange the presented information into an ordered format.
 ###### Information Findability
+The ability to locate a specific piece of information contained within an information space. 
 ##### Physical Manipulation
+The ability to interact with a physical product in a meaningful manner.
 ##### Collaboration
+The ability to use the same device or product with others to accomplish a task. 
 ##### Feedback
+The ability to respond to user actions in a meaningful manner.
 #### User 
 ##### Personalization
+The ability to change part(s) of a product to match user preferences. 
 ##### Privacy
+The degree to which the user of a particular product is able to control their personal information flow. 
 ##### Security
+The ability to ensure safety from theft, damage, or misuse.
 ##### Accessibility
+The ability to accommodate different users with a wide variety of characteristics, backgrounds, physical or mental abilities, or needs.
 ### Interface 
-
 #### Intrinsic Properties 
 ##### Cost
+The amount that has to be paid or spent to buy or obtain something.
 ##### Information Volume
+The amount of information that a product can contain.
 ##### Information Variety
+The number of content forms (i.e. text, video) employed in the presentation of information in a system. 
 ##### Physical Reconfigurability
+The ability to be shaped into different physical forms.
 #### Digitally Extended Properties
+##### Digitalization
+A measure of how efficiently data can be transformed from its original capture format (i.e. handwriting) to a digitally interpretable or processable form. 
 ### Context
-
 #### Spatiality
+The quality of being associated with space or an arrangement (location, position, direciton) in space.
 #### Temporality
+The quality of being associated with time or an arrangement in time. 
 #### Environment
+The quality of being associated with an environment.
+
 # Phase 3: Crowd-sourcing 
 We wanted to reveal how common paper products perform for each attribute in our framework. We wanted to quantitatively determine which dimensions are lacking and therefore require enhancement for a particular product from a user point of view. We have had some experience with crowd-sourcing, a user engagement method that prior research has demonstrated to be effective [Amazon's Mechanical Turk, Buhrmester, Kwang, Gosling; Crowdsourcing user studies with Mechanical Turk, Kittur, Chi, Suh]. Therefore, we chose to investigate if crowd-sourcing on Amazon's Mechanical Turk for user preferences could reveal the strengths and weaknesses of different products.  
 
