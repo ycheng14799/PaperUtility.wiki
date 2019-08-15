@@ -36,6 +36,7 @@ Overall, we reviewed 113 papers. Table 1 presents a breakdown of the works we re
 ## A Conceptual Framework for Evaluating the Utility of Augmented Paper Products
 In this section, we present the design space we defined for the utility of augmented paper products. We organize the attributes we distilled from our literature review using the utility function defined in [Utility of Human-Computer Interactions, Toomim, Kriplean, Portner, and Landay]. We separate our attributes into the categories of task, interface, and context. 
 ### Task
+
 #### Interaction
 ##### Range of Content Input
 ##### Information Navigation
@@ -51,6 +52,7 @@ In this section, we present the design space we defined for the utility of augme
 ##### Security
 ##### Accessibility
 ### Interface 
+
 #### Intrinsic Properties 
 ##### Cost
 ##### Information Volume
@@ -58,6 +60,7 @@ In this section, we present the design space we defined for the utility of augme
 ##### Physical Reconfigurability
 #### Digitally Extended Properties
 ### Context
+
 #### Spatiality
 #### Temporality
 #### Environment
