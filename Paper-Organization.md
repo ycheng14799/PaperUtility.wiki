@@ -31,7 +31,9 @@ The methodology we used to review the collection of eligible documents we assemb
 
 Overall, we reviewed 113 papers. Table 1 presents a breakdown of the works we reviewed by conference and journal (INSERT TABLE). Figure 1 presents the time distribution of the works. In the following section, we will present our findings about the sort of paper products current researchers are working with and compare our findings to our initial workshop results. We will also present the framework of paper utility we synthesized from our literature review. 
 
-## Findings
+## Common Products
+
+## A Conceptual Framework for Evaluating the Utility of Augmented Paper Products
 
 # Phase 3: Crowd-sourcing 
 We wanted to reveal how common paper products perform for each attribute in our framework. We wanted to quantitatively determine which dimensions are lacking and therefore require enhancement for a particular product from a user point of view. We have had some experience with crowd-sourcing, a user engagement method that prior research has demonstrated to be effective [Amazon's Mechanical Turk, Buhrmester, Kwang, Gosling; Crowdsourcing user studies with Mechanical Turk, Kittur, Chi, Suh]. Therefore, we chose to investigate if crowd-sourcing on Amazon's Mechanical Turk for user preferences could reveal the strengths and weaknesses of different products.  
@@ -48,7 +50,12 @@ We chose to collect user preferences via pairwise comparisons instead of Likert 
 Participants found our experiment on Mechanical Turk as a HIT. We restricted participants to Mechanical Turk workers with a greater than 95% approval rating, who were also located in the United States. Workers were provided with a short description of our study objectives and of the task (i.e. number of questions in the survey). Workers were compensated $0.1 for each task they complete. 
 
 ### Quality of Responses 
-To control the quality of the data we received, we screened the responses for inconsistencies. In our survey, we included several duplicate comparisons. We reasoned that if the participant was genuinely answering the survey questions, their answers to the duplicate questions would be consistent. 
+To control the quality of the data we received, we screened the responses for inconsistencies. In our survey, we included several duplicate comparisons. We reasoned that if the participant was genuinely answering the survey questions, their answers to the duplicate questions would be consistent. For example, given two questions asking for a comparison between paper products A and B for a particular attribute, we expected the participant to answer either A twice or B twice. With this consistency check, we omitted 35.7% of the responses we received. Ultimately, we used 200 survey responses for our analysis, ten for each attribute to control for inter-worker biases.  
+
+We measured the level of agreement among the remaining survey responses with an overall Fleiss Kappa statistic [Measuring Nominal Scale Agreement Among Many Raters, Fleiss]. The Fleiss Kappa of our data was calculated at 0.611, indicating a substantial strength of agreement [The Measurement of Observer Agreement for Categorical Data, Landis and Koch].
+
+# Preference Results 
+
 
 ## Findings
 # Design Considerations
