@@ -55,7 +55,7 @@ To control the quality of the data we received, we screened the responses for in
 We measured the level of agreement among the remaining survey responses with an overall Fleiss Kappa statistic [Measuring Nominal Scale Agreement Among Many Raters, Fleiss]. The Fleiss Kappa of our data was calculated at 0.611, indicating a substantial strength of agreement [The Measurement of Observer Agreement for Categorical Data, Landis and Koch].
 
 ### Calculating a Preference Score
-We wanted a single 
+We wanted to assign a single numerical value to a particular product's relative performance for a given dimension of paper utility. Therefore, with our pairwise results, for each attribute, we calculated the Bradley-Terry scale values for each product [MM Algorithms for Generalized Bradley-Terry Models, Hunter]. The Bradley-Terry scale value for each product is an estimate of the probability that users will pick that product when considering a certain attribute. We equate that probability to user preference, and in turn user understanding of the performance of a particular product in terms of a given attribute.  
 
 ## Findings
 # Design Considerations
