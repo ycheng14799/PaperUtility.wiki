@@ -33,8 +33,9 @@ Overall, we reviewed 113 papers. Table 1 presents a breakdown of the works we re
 
 ## Findings
 
-# Phase 3: Crowdsourcing 
-Assign a quantitative value for utility purposes
+# Phase 3: Crowd-sourcing 
+
+
 ## Method
 ## Findings
 # Design Considerations
