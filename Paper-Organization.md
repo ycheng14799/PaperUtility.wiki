@@ -21,7 +21,8 @@ Identification of paper products, understanding user expectations
 # Phase 2: Literature review 
 To capture the design space of augmented paper products, we decided to perform a systematic review of novel augmented paper technologies in the HCI field. From a total of 113 publications we were able to identify the common mediums used for augmented paper and extract twenty dimensions defining its utility.
 ## Method
-Following the example of [Caraban, Karapanos, Goncalves, Campos], we focused our search in the top twenty HCI journals and conferences according to the Google Scholar Rankings. We restricted the search range to 2002-2019 to capture all studies on augmented paper following the publication of the Sellen and Harper book []. We included only articles presenting novel prototypes, excluding user study oriented papers and framework proposals. 
+Following the example of [Caraban, Karapanos, Goncalves, Campos], we focused our search in the top twenty HCI journals and conferences according to the Google Scholar Rankings. We restricted the search range to 2002-2019 to capture all studies on augmented paper following the publication of the Sellen and Harper book []. We included only articles presenting novel prototypes, excluding user study oriented papers and framework proposals. Relevant studies were identified by manually searching through the online databases of ACM, IEEE, Taylor and Francis, Elsvier, and Springer and filtering through article reference lists.
+
 ## Findings
 # Phase 3: Crowdsourcing 
 Assign a quantitative value for utility purposes
