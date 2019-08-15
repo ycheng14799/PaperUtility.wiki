@@ -60,7 +60,7 @@ We wanted to assign a single numerical value to a particular product's relative 
 To evaluate whether our Bradley-Terry scale values describe the pair-wise comparisons well, we performed a statistical hypothesis test. We assumed the following as our null hypothesis: the difference between the predicted probabilities of our model and the actual probabilities equals to 0. We designated a significance level of 0.05. After calculating p-values using a z-statistic, we found that all of our p-values were greater than 0.05, hence our null hypothesis holds true. We took the statistical validation of our null hypothesis to mean that the Bradley-Terry model we optimized for fits our data well.
 
 ## Findings: Strengths and Weaknesses of Common Paper Products
-We examined the Bradley-Terry values we obtained through the lens of novel interface and interaction design. We firstly wanted to identify the aspects of different paper products that should be preserved when building new augmented paper prototypes. Secondly, we wanted to identify the aspects of different paper products that are weaker. The weaknesses of different paper products indicate concrete opportunities for further research and innovation. 
+We examined the Bradley-Terry values we obtained through the lens of novel interface and interaction design. We firstly wanted to identify the aspects of different paper products that should be preserved when building new augmented paper prototypes. Secondly, we wanted to identify the aspects of different paper products that are weaker. The weaknesses of different paper products represent concrete opportunities for further research and innovation. 
 
 # Design Considerations
 
