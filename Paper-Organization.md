@@ -25,6 +25,7 @@ Following the example of [Caraban, Karapanos, Goncalves, Campos], we focused our
 
 We firstly searched for articles that featured the the term "augmented paper" and selected out works that meet the criteria articulated above. We then extended our search to works that featured the terms "interactive paper," "paper interfaces," and "paper computing," again selecting out works that meet our constraints. We extended our search because "interactive paper," "paper interfaces," "paper computing," and "augmented paper" all describe the same sort of technologies we are interested in, and are often used interchangeably in the literature [Electronic Popables, Qi and Buechley; PapierCraft, Liao and Guimbretiere; PaperPoint, Signer and Norrie; Interactive Paper, Mackay, Fayard].
 
+The methodology we used to review the collection of eligible documents we assembled is as follows. 
 ## Findings
 # Phase 3: Crowdsourcing 
 Assign a quantitative value for utility purposes
