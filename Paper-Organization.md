@@ -37,7 +37,9 @@ Overall, we reviewed 113 papers. Table 1 presents a breakdown of the works we re
 We wanted to reveal how common paper products perform for each attribute in our framework. We wanted to quantitatively determine which dimensions are lacking and therefore require enhancement for a particular product from a user point of view. We have had some experience with crowd-sourcing, a user engagement method that prior research has demonstrated to be effective [Amazon's Mechanical Turk, Buhrmester, Kwang, Gosling; Crowdsourcing user studies with Mechanical Turk, Kittur, Chi, Suh]. Therefore, we chose to investigate if crowd-sourcing on Amazon's Mechanical Turk for user preferences could reveal the strengths and weaknesses of different products.  
 
 ## Method
+To the end of quantitatively measuring user preferences for various paper products in the context of the different attributes defined in our framework, we designed and published a series of surveys on Amazon's Mechanical Turk. All in all, we published twenty different surveys, one for each attribute in our framework that we wanted participants to evaluate our twelve common paper products against. 
 
+Each survey consisted of an instructions page that introduces the participant to the attribute that they are supposed to evaluate various paper products against (INCLUDE SCREENSHOT), a consent form, several demographics questions, and a total of 70 questions asking the participant to perform pairwise comparisons between products. The 70 questions include 4 duplicate questions for response quality checking. 
 
 ## Findings
 # Design Considerations
