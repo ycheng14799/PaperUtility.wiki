@@ -42,7 +42,7 @@ In this section, we present the design space we defined for the utility of augme
 ##### Information Navigation
 ###### Information Exploration
 ###### Information Organization
-###### Findability
+###### Information Findability
 ##### Physical Manipulation
 ##### Collaboration
 ##### Feedback
