@@ -59,7 +59,8 @@ We wanted to assign a single numerical value to a particular product's relative 
 
 To evaluate whether our Bradley-Terry scale values describe the pair-wise comparisons well, we performed a statistical hypothesis test. We assumed the following as our null hypothesis: the difference between the predicted probabilities of our model and the actual probabilities equals to 0. We designated a significance level of 0.05. After calculating p-values using a z-statistic, we found that all of our p-values were greater than 0.05, hence our null hypothesis holds true. We equated the statement of the null hypothesis to mean the Bradley-Terry model we optimized for fits our data well.
 
-## Findings
+## Findings: Strengths and Weaknesses of Common Paper Products
+
 # Design Considerations
 # How to use the conceptual framework
 # Discussion & Future Work 
