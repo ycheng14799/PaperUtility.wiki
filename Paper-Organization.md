@@ -42,9 +42,9 @@ To the end of quantitatively measuring user preferences for various paper produc
 
 Each survey consisted of an instructions page that introduces the participant to the attribute that they are supposed to evaluate various paper products against (INCLUDE SCREENSHOT), a consent form, several demographics questions, and a total of 70 questions asking the participant to perform pairwise comparisons between products (INCLUDE SCREENSHOT). The 70 questions included 4 duplicate questions for response quality checking. To control for question order bias, we shuffle the questions for each participant. We also shuffle the order in which the product options are presented to the participant within each pairwise comparison. 
 
-We chose to collect user preferences via pairwise comparisons instead of Likert scales because for several of our attributes, the meaning of different values on the Likert scale is highly ambiguous. Likewise, as participants of our survey have to evaluate a non-trivial number of products against each other, we reasoned it will be easier for the participant to discriminate between two products than to differentiate among all the products at once and place them on an interval scale. Several prior studies have demonstrated the failings of Likert scales [INCLUDE CITATION] in providing accurate results and the advantages of using pairwise comparisons instead [INCLUDE CITATION]. 
+We chose to collect user preferences via pairwise comparisons instead of Likert scales because for several of our attributes, the meaning of different values on the Likert scale is highly ambiguous. Likewise, since participants of our survey have to evaluate a non-trivial number of products against each other, we reasoned that it will be easier for the participant to discriminate between two products than to differentiate among all the products at once and place them on an interval scale. Several prior studies have demonstrated the failings of Likert scales [INCLUDE CITATION] in providing accurate results and the advantages of using pairwise comparisons instead [INCLUDE CITATION]. 
 
-### Participants
+### Recruiting Participants
 
 ## Findings
 # Design Considerations
