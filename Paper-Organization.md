@@ -62,5 +62,7 @@ To evaluate whether our Bradley-Terry scale values describe the pair-wise compar
 ## Findings: Strengths and Weaknesses of Common Paper Products
 
 # Design Considerations
+
 # How to use the conceptual framework
+
 # Discussion & Future Work 
