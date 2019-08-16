@@ -1,6 +1,7 @@
 # Introduction
 * Ubiquity of paper
-Although the advent of mobile computing is often discussed in tandem with realizing the dream of a paperless office [HoloDoc, Li et al.], physical documents and paper products remain ubiquitous in our lives. 
+Although the advent of mobile computing is often discussed in tandem with the realization of a paperless office [HoloDoc, Li et al.], physical documents and paper products remain ubiquitous in our lives. Standardized examinations are still administered using paper forms, doctors persist on issuing patients physical notes, and students continue to read from printed articles despite the availability of digital versions. 
+
 * Negative perceptions of paper
 * Sellen: Myth of the Paperless Office
 * Augmented paper
