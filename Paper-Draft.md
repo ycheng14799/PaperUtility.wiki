@@ -1,22 +1,23 @@
 # Introduction
-* Set the stage.
-* Rising sentiments against paper 
-* Sellen
-* AR as the solution 
-* Introduce several pioneering and recent works 
-* Introduce gap 
-* Approach from perspective of utility 
-* Introduce paper objectives
-* State contributions 
-* Define report structure
+* Ubiquity of paper
+* Negative perceptions of paper
+* Sellen: Myth of the Paperless Office
+* Augmented paper
+* Several pioneering and recent works 
+* Research gap: Lack of a framework 
+* Utility
+* Paper objectives
+* Contributions 
+* Report structure
 # Related Works 
-## Paper products & digitalization
-## Continued Use of Paper
-## Augmented Reality as the binder between physical and digital 
-## Utility of Paper 
+* Digitization
+* Continued usage of paper
+* Augmented reality: Bridging the physical and digital 
+* Utility
 # Phase 1: Workshop 
 Identification of paper products, understanding user expectations 
 ## Method
+
 ## Findings
 
 # Phase 2: Literature review 
