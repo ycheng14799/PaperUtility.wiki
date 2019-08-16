@@ -9,7 +9,7 @@ Yet, despite the benefits of paper as a medium, there are evident limitations to
 Several prior studies have recognized that paper and electronic media have complementary profiles of strengths and weaknesses [Bridging the paper and electronic worlds, Johnson et al; Interacting with paper on the DigitalDesk, Wellner]. While earlier works were primarily concerned with enhancing word documents, present research has rapidly expanded to encompass a wider scope of applications, ranging from sticky notes [Affinity Lens, Subramonyam et al.] to comic books [Augmentation not Duplication, Kljun et al.]. Despite the popularization of synergistic digital-and-paper systems, with an increasing number of prototypes being proposed at human-computer interaction conferences like CHI, there currently lacks a systematic method of evaluating the effectiveness of augmenting paper with technology. 
 
 * Research gap: Lack of a framework 
-
+We therefore propose to rethink the design space of paper products.
 
 
 * Utility
