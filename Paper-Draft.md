@@ -31,10 +31,10 @@ The methodology we used to review the collection of eligible documents we assemb
 
 Overall, we reviewed 113 papers. Table 1 presents a breakdown of the works we reviewed by conference and journal (INSERT TABLE). Figure 1 presents the time distribution of the works. In the following section, we will present our findings about the sort of paper products current researchers are working with and compare our findings to our initial workshop results. We will also present the framework of paper utility we synthesized from our literature review. 
 
-![Publications by Conference](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/publicatiosnByConference.png?token=AIPBII7QHSAOPT6WV5XDZG25L5XBY)
+![Publications by Conference](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/publicatiosnByConference.png?token=AIPBII7QHSAOPT6WV5XDZG25L5XBY)<br>
 Figure. The number of augmented paper related publications in different venues as of 2002.
 
-![Publications by Year](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/publicationsByYear.png?token=AIPBII3V7L4QGG5JTCBEOAC5L5XBQ)
+![Publications by Year](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/publicationsByYear.png?token=AIPBII3V7L4QGG5JTCBEOAC5L5XBQ)<br>
 Figure. The number of augmented paper related publications over the years. 
 
 ## Common Products
@@ -118,7 +118,8 @@ To evaluate whether our Bradley-Terry scale values describe the pair-wise compar
 We examined the Bradley-Terry values we obtained through the lens of novel interface and interaction design. We firstly wanted to identify the aspects of different paper products that should be preserved when building new augmented paper prototypes. Secondly, we wanted to identify the weaker aspects of different paper products. The weaknesses of different paper products represent concrete opportunities for further research and innovation. Fig. shows the product rankings and Bradley-Terry scale values for each attribute. 
 
 Fig. Bradley-Terry scale values of the products for each attribute. 
-![BT scale vals](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallel.png?token=AIPBII7OEJPHIETGB4UBK2K5L5ZXY)
+![BT scale vals](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallel.png?token=AIPBII6R4UZE6WSNWVRHYCC5L53CQ)
+![BT scale vals cropped](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallelCrop.png?token=AIPBII2FYPJX3VBVLMWXC5S5L53DC)
 
 # Design Considerations
 
