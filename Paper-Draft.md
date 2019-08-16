@@ -61,49 +61,49 @@ Figure. Design space of augmented paper. We identified 20 attributes that togeth
 ### Task
 #### Interaction
 **Range of Content Input:** This dimension refers to the number of different user input modes a product can have. 
-* **Example:**
+* **Example:** <br>
 ##### Information Navigation
 **Information Exploration:** This dimension refers to the ability to view, examine, and understand an information space.<br> 
-* **Example:**
+* **Example:** <br>
 **Information Organization:** This dimension refers to the ability to rearrange the presented information into an ordered format.<br>
-* **Example:**
+* **Example:** <br>
 **Information Findability:** This dimension refers to the ability to locate a specific piece of information contained within an information space.<br>
-* **Example:**
+* **Example:** <br>
 **Physical Manipulation:** This dimension refers to the ability to interact with a physical product in a meaningful manner.<br>
-* **Example:**
+* **Example:** <br>
 **Collaboration:** This dimension refers to the ability to use the same device or product with others to accomplish a task.<br> 
-* **Example:**
+* **Example:** <br>
 **Feedback:** This dimension refers to the ability to respond to user actions in a meaningful manner.
-* **Example:**
+* **Example:** <br>
 #### User 
 **Personalization:** This dimension refers to the ability to change part(s) of a product to match user preferences.<br> 
-* **Example:**
+* **Example:** <br>
 **Privacy:** This dimension refers to the degree to which the user of a particular product is able to control their personal information flow.<br>
-* **Example:**
+* **Example:** <br>
 **Security:** This dimension refers to the ability to ensure safety from theft, damage, or misuse.<br>
-* **Example:**
+* **Example:** <br>
 **Accessibility:** This dimension refers to the ability to accommodate different users with a wide variety of characteristics, backgrounds, physical or mental abilities, or needs.
-* **Example:**
+* **Example:** <br>
 ### Interface 
 #### Intrinsic Properties 
 **Cost:** The amount that has to be paid or spent to buy or obtain something.<br>
-* **Example:**
+* **Example:** <br>
 **Information Volume:** Information volume refers to the amount of information that a product can contain.<br>
-* **Example:**
+* **Example:** <br>
 **Information Variety:** This dimension refers to the number of content forms (i.e. text, video) employed in the presentation of information in a system.<br>
-* **Example:**
+* **Example:** <br>
 **Physical Reconfigurability:** This dimension refers to the ability to be shaped into different physical forms.
-* **Example:**
+* **Example:** <br>
 #### Digitally Extended Properties
 **Ease of Digitalization:** Ease of digitalization is a measure of how efficiently data can be transformed from its original capture format (i.e. handwriting) to a digitally interpretable or processable form. 
-* **Example:**
+* **Example:** <br>
 ### Context
 **Spatiality:** This dimension refers to the quality of being associated with space or an arrangement (location, position, direciton) in space.<br>
-* **Example:**
+* **Example:** <br>
 **Temporality:** This dimension refers to the quality of being associated with time or an arrangement in time.<br>
-* **Example:**
+* **Example:** <br>
 **Environment:** This dimension refers to the quality of being associated with an environment.
-* **Example:**
+* **Example:** <br>
 
 # Phase 3: Crowd-sourcing 
 We wanted to reveal how common paper products perform for each attribute in our framework. We wanted to quantitatively determine which dimensions are lacking and therefore require enhancement for a particular product from a user point of view. We have had some experience with crowd-sourcing, a user engagement method that prior research has demonstrated to be effective [Amazon's Mechanical Turk, Buhrmester, Kwang, Gosling; Crowdsourcing user studies with Mechanical Turk, Kittur, Chi, Suh]. Therefore, we chose to investigate if crowd-sourcing on Amazon's Mechanical Turk for user preferences could reveal the strengths and weaknesses of different products.  
