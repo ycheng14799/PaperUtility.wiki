@@ -8,23 +8,28 @@ Yet, despite the benefits of paper as a medium, there are evident limitations to
 ## Hybrid digital-physical technologies
 Several prior studies have recognized that paper and electronic media have complementary profiles of strengths and weaknesses [Bridging the paper and electronic worlds, Johnson et al; Interacting with paper on the DigitalDesk, Wellner]. While earlier works were primarily concerned with enhancing word documents, present research has rapidly expanded to encompass a wider scope of applications, ranging from sticky notes [Affinity Lens, Subramonyam et al.] to comic books [Augmentation not Duplication, Kljun et al.]. Despite the popularization of synergistic digital-and-paper systems, with an increasing number of prototypes being proposed at human-computer interaction conferences like CHI, there currently lacks a systematic method of evaluating the effectiveness of augmenting paper with technology. 
 
-# Research gap: Lack of a framework 
-We propose to rethink the design space of paper products along the lines of utility [Utility of Human-Computer Interactions, Toomim et al.]. We apply [Utility of Human-Computer Interactions, Toomim et al.]'s evaluation framework to the specific domain of paper to quantitatively determine the strengths and weaknesses of different products, and in turn reveal opportunities for further research and design guidelines in digitally-augmented paper technologies. 
+# Addressing the research gap
+We propose to rethink the design space of paper products along the lines of the economic concept of utility [Utility of Human-Computer Interactions, Toomim et al.]. We apply [Utility of Human-Computer Interactions, Toomim et al.]'s evaluation framework to the specific domain of paper to quantitatively determine the strengths and weaknesses of different products, and in turn reveal opportunities for further research and design guidelines in digitally-augmented paper technologies. 
 
-* Utility
-* Paper objectives
-* Contributions 
+# Research objectives 
+Concretely, our research objectives were threefold. Our first objective was to identify the uses of paper products in an everyday context, to determine user preferences and needs. Secondly, we wanted to reveal how past research in HCI has addressed these needs via computer augmentation, and to distill a framework consisting of the different dimensions in which the utility of paper products can be increased with technology. Lastly, we wanted to quantitatively evaluate the performance of common paper products using our framework to identify opportunities for future research. We achieved our objectives by carrying out our research in three phases: 
+1. We conducted a semi-structured workshop inquiring about participant's daily interactions with paper products. 
+2. We performed a systematic literature review of articles in the top HCI conference proceedings and journals which proposed augmented paper prototypes 
+3. We use Amazon's Mechanical Turk platform to quantitatively evaluate 12 paper products using our framework.   
+
+# Contributions 
+This paper offers two core contributions: 
+1. We provide a conceptual framework for organizing the aspects that determine the utility of a paper product into 20 dimensions - range of content input, information exploration, information organization, information findability, physical manipulation, collaboration, feedback, personalization, privacy, security, accessibility, cost, information volume, information variety, physical reconfigurability, ease of digitalization, and durability. This framework enables a structured way of talking about augmented paper technologies, and helps with identifying future research directions. 
+2. We evaluate 12 common paper products using our framework, revealing the strengths and weaknesses of different products. From a design point of view, the strengths of different products represent attributes to preserve, while the weaknesses represent aspects that can be enriched with technology. 
+
 * Report structure
+In the following sections of this paper... 
+
 # Related Works 
 * Digitization
 * Continued usage of paper
 * Augmented reality: Bridging the physical and digital 
 * Utility
-# Evaluating the Utility of Augmented Paper
-We aimed to define a framework for evaluating the utility of augmented paper technologies. Our first objective was to identify the uses of paper products in an everyday context, to determine user preferences and needs. Secondly, we wanted to reveal how past research in HCI has addressed these needs via computer augmentation, and to distill a framework consisting of the different dimensions in which paper can be enhanced with technology. Lastly, we wanted to quantitatively evaluate the performance of common paper products using our framework to identify opportunities for future research. We achieved out objectives by carrying out our research in three phases: 
-1. We conducted a semi-structured workshop inquiring about participant's daily interactions with paper products. 
-2. We performed a systematic literature review of articles in the top HCI conference proceedings and journals which proposed augmented paper prototypes 
-3. We use Amazon's Mechanical Turk platform to quantitatively evaluate 12 paper products using our framework. 
 
 # Phase 1: Workshop 
 
