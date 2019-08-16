@@ -6,7 +6,7 @@ Although the advent of mobile computing is often discussed in tandem with the re
 Yet, despite the benefits of paper as a medium, there are evident limitations to what it can afford [The Myth of the Paperless Office, Sellen and Richard]. For instance, digital alternatives to paper allow for faster full-text searching and access to rich media [The Myth of the Paperless Office, Sellen and Richard; HoloDoc, Li et al.]. Likewise, the increasing volume and velocity of big data is gradually rendering the use of paper infeasible for information processing []. 
 
 ## Hybrid digital-physical technologies
-Several prior studies have recognized that paper and electronic media have complementary profiles of strengths and weaknesses [Bridging the paper and electronic worlds, Johnson et al; Interacting with paper on the DigitalDesk, Wellner]. 
+Several prior studies have recognized that paper and electronic media have complementary profiles of strengths and weaknesses [Bridging the paper and electronic worlds, Johnson et al; Interacting with paper on the DigitalDesk, Wellner]. While earlier works were primarily concerned with enhancing word documents, prsent research has rapidly expanded to encompass a wider scope of applications, ranging from sticky notes [Affinity Lens, Subramonyam et al.] to comic books [Augmentation not Duplication, Kljun et al.].
 
 f paper and electronic media led researchers to explore the potential of hybrid paper-digital systems [17].
 
