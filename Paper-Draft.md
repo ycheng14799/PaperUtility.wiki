@@ -122,6 +122,8 @@ Fig. Bradley-Terry scale values of the products for each attribute.
 A cropped version of the graph above excluding the skewed data-point for durability:
 ![BT scale vals cropped](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallelCrop.png?token=AIPBII2FYPJX3VBVLMWXC5S5L53DC)
 
+Fig. Attribute performance of each paper product
+![Radar](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/radarCrop.png?token=AIPBII77UF7MSTG7VNT6PQS5L57JE)
 
 # How to use the conceptual framework
 
