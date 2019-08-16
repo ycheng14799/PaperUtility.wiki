@@ -1,12 +1,12 @@
 # Introduction
-# The ubiquity of Paper
+## The ubiquity of Paper
 Although the advent of mobile computing is often discussed in tandem with the realization of a paperless office [Sellen], physical documents and paper products remain ubiquitous in our lives [HoloDoc, Li et al.]. Standardized examinations are still administered using paper forms, doctors persist on issuing patients physical notes, and students continue to read from printed articles despite the availability of digital versions. A significant amount of research has been conducted to explain the persistence of paper paper products in spite of recent technological advancements. Several prior studies focused on distilling out specific physical affordances of paper, such as its organizability in space and its allowance for the interweaving of the reading and writing processes [The Myth of the Paperless Office, Sellen and Richard; HoloDoc, Li et al; Effects of paper on cross-reference readings for multiple documents, Takano et al.; Active reading, Tashman and Edwards; A comparison of reading paper and on-line documents, O'hara and Sellen; Paper as an analytic resource, Sellen and Harper]. Others explored the capacity of paper in supporting collaborative activities [The Myth of the Paperless Office, Sellen and Richard; Paper vs. tablets, Haber et al.].
 
-# Limitations of paper 
+## Limitations of paper 
 Yet, despite the benefits of paper as a medium, there are evident limitations to what it can afford [The Myth of the Paperless Office, Sellen and Richard]. For instance, digital alternatives to paper allow for faster full-text searching and access to rich media [The Myth of the Paperless Office, Sellen and Richard; HoloDoc, Li et al.]. Likewise, the increasing volume and velocity of big data is gradually rendering the use of paper infeasible for information processing []. 
 
-# Hybrid digital-physical technologies
-Several prior studies have recognized that paper and electronic media have complementary profiles of strengths and weaknesses [Bridging the paper and electronic worlds, Johnson et al; Interacting with paper on the DigitalDesk, Wellner].
+## Hybrid digital-physical technologies
+Several prior studies have recognized that paper and electronic media have complementary profiles of strengths and weaknesses [Bridging the paper and electronic worlds, Johnson et al; Interacting with paper on the DigitalDesk, Wellner]. 
 
 f paper and electronic media led researchers to explore the potential of hybrid paper-digital systems [17].
 
