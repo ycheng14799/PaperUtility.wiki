@@ -19,9 +19,9 @@ Concretely, our research objectives were threefold. Our first objective was to i
 
 ## Research questions:
 
-With the emerging technologies like Augmented Reality, what design spaces and utilities of paper products could be en-riched, enhanced and explored?Exploration of quantitative measuring methods to specify utility of paper products, e.g., information volume, privacy, ...
+1.With the emerging technologies like Augmented Reality, what design spaces and utilities of paper products could be en-riched, enhanced and explored?Exploration of quantitative measuring methods to specify utility of paper products, e.g., information volume, privacy, ...
 
-To what extent some particular attributes of paper product could be measured? 
+2.To what extent some particular attributes of paper product could be measured? 
 What quantitatively or qualitatively user-centered measurement framework could help evaluate the utility of paper products?
 
 ## Contributions 
@@ -34,6 +34,7 @@ In the following sections of this paper...
 
 # Related Works 
 * Digitization
+
 * Continued usage of paper
 * Augmented reality: Bridging the physical and digital 
 * Utility
