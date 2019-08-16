@@ -118,7 +118,8 @@ To evaluate whether our Bradley-Terry scale values describe the pair-wise compar
 We examined the Bradley-Terry values we obtained through the lens of novel interface and interaction design. We firstly wanted to identify the aspects of different paper products that should be preserved when building new augmented paper prototypes. Secondly, we wanted to identify the weaker aspects of different paper products. The weaknesses of different paper products represent concrete opportunities for further research and innovation. Fig. shows the product rankings and Bradley-Terry scale values for each attribute. 
 
 Fig. Bradley-Terry scale values of the products for each attribute. 
-![BT scale vals](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallel.png?token=AIPBII6R4UZE6WSNWVRHYCC5L53CQ)
+![BT scale vals](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallel.png?token=AIPBII6R4UZE6WSNWVRHYCC5L53CQ)<br>
+A cropped version of the graph above excluding the skewed data-point for durability:
 ![BT scale vals cropped](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/BTLScaleScoreParallelCrop.png?token=AIPBII2FYPJX3VBVLMWXC5S5L53DC)
 
 # Design Considerations
