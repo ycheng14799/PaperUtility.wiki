@@ -1,8 +1,8 @@
 # Introduction
-## The ubiquity of Paper
-Although the advent of mobile computing is often discussed in tandem with the realization of a paperless office [Sellen], physical documents and paper products remain ubiquitous in our lives [HoloDoc, Li et al.]. Standardized examinations are still administered using paper forms, doctors persist on issuing patients physical notes, and students continue to read from printed articles despite the availability of digital versions. A significant amount of research has been conducted to explain the persistence of paper paper products in spite of recent technological advancements. Several prior studies focused on distilling out specific physical affordances of paper, such as its organizability in space and its allowance for the interweaving of the reading and writing processes [The Myth of the Paperless Office, Sellen and Richard; HoloDoc, Li et al; Effects of paper on cross-reference readings for multiple documents, Takano et al.; Active reading, Tashman and Edwards; A comparison of reading paper and on-line documents, O'hara and Sellen; Paper as an analytic resource, Sellen and Harper]. Others explored the capacity of paper in supporting collaborative activities [The Myth of the Paperless Office, Sellen and Richard; Paper vs. tablets, Haber et al.].
+## The ubiquity of Paper in academia, industry across appplicaions
+Although the advent of mobile computing is often discussed in tandem with the realization of a paperless office [Sellen], physical documents and paper products remain ubiquitous in our lives [HoloDoc, Li et al.]. Standardized examinations are still administered using paper forms, doctors persist on issuing patients physical notes, and students continue to read from printed articles despite the availability of digital versions. A significant amount of research has been conducted to explain the persistence of paper products in spite of recent technological advancements. Several prior studies focused on distilling out specific physical affordances of paper, such as its organizability in space and its allowance for the interweaving of the reading and writing processes [The Myth of the Paperless Office, Sellen and Richard; HoloDoc, Li et al; Effects of paper on cross-reference readings for multiple documents, Takano et al.; Active reading, Tashman and Edwards; A comparison of reading paper and on-line documents, O'hara and Sellen; Paper as an analytic resource, Sellen and Harper]. Others explored the capacity of paper in supporting collaborative activities [The Myth of the Paperless Office, Sellen and Richard; Paper vs. tablets, Haber et al.].
 
-## Limitations of paper 
+## Limitations of paper- digitalization
 Yet, despite the benefits of paper as a medium, there are evident limitations to what it can afford [The Myth of the Paperless Office, Sellen and Richard]. For instance, digital alternatives to paper allow for faster full-text searching and access to rich media [The Myth of the Paperless Office, Sellen and Richard; HoloDoc, Li et al.]. Likewise, the increasing volume and velocity of big data is gradually rendering the use of paper infeasible for information processing []. 
 
 ## Hybrid digital-physical technologies
@@ -16,6 +16,13 @@ Concretely, our research objectives were threefold. Our first objective was to i
 1. We conducted a semi-structured workshop inquiring about participant's daily interactions with paper products. 
 2. We performed a systematic literature review of articles in the top HCI conference proceedings and journals which proposed augmented paper prototypes 
 3. We use Amazon's Mechanical Turk platform to quantitatively evaluate 12 paper products using our framework.   
+
+## Research questions:
+
+With the emerging technologies like Augmented Reality, what design spaces and utilities of paper products could be en-riched, enhanced and explored?Exploration of quantitative measuring methods to specify utility of paper products, e.g., information volume, privacy, ...
+
+To what extent some particular attributes of paper product could be measured? 
+What quantitatively or qualitatively user-centered measurement framework could help evaluate the utility of paper products?
 
 ## Contributions 
 This paper offers two core contributions: 
