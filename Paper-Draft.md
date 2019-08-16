@@ -31,6 +31,12 @@ The methodology we used to review the collection of eligible documents we assemb
 
 Overall, we reviewed 113 papers. Table 1 presents a breakdown of the works we reviewed by conference and journal (INSERT TABLE). Figure 1 presents the time distribution of the works. In the following section, we will present our findings about the sort of paper products current researchers are working with and compare our findings to our initial workshop results. We will also present the framework of paper utility we synthesized from our literature review. 
 
+![Publications by Conference](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/publicatiosnByConference.png?token=AIPBII7QHSAOPT6WV5XDZG25L5XBY)
+Figure. The number of augmented paper related publications in different venues as of 2002.
+
+![Publications by Year](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/publicationsByYear.png?token=AIPBII3V7L4QGG5JTCBEOAC5L5XBQ)
+Figure. The number of augmented paper related publications over the years. 
+
 ## Common Products
 ![Workshop versus Literature](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/WorkshopVLit.png?token=AIPBII6SYMTYEINPETAMUJC5L5KXE)
 Fig. An overview of the common products used HCI research for augmented paper prototypes and in an everyday context by participants recruited on a university campus. 
