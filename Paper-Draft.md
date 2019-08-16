@@ -33,7 +33,7 @@ Overall, we reviewed 113 papers. Table 1 presents a breakdown of the works we re
 
 ## Common Products
 ![Workshop versus Literature](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/WorkshopVLit.png?token=AIPBII6SYMTYEINPETAMUJC5L5KXE)
-Fig. An overview of the common products used HCI research for augmented paper prototypes and in an everyday context. 
+Fig. An overview of the common products used HCI research for augmented paper prototypes and in an everyday context by participants recruited on a university campus. 
 
 We present our findings on the common products used in HCI research as a base medium for augmented paper prototypes (Fig). We contrast our results from surveying the HCI literature with our workshop findings. 
 
