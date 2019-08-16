@@ -8,9 +8,8 @@ Yet, despite the benefits of paper as a medium, there are evident limitations to
 ## Hybrid digital-physical technologies
 Several prior studies have recognized that paper and electronic media have complementary profiles of strengths and weaknesses [Bridging the paper and electronic worlds, Johnson et al; Interacting with paper on the DigitalDesk, Wellner]. While earlier works were primarily concerned with enhancing word documents, present research has rapidly expanded to encompass a wider scope of applications, ranging from sticky notes [Affinity Lens, Subramonyam et al.] to comic books [Augmentation not Duplication, Kljun et al.]. Despite the popularization of synergistic digital-and-paper systems, with an increasing number of prototypes being proposed at human-computer interaction conferences like CHI, there currently lacks a systematic method of evaluating the effectiveness of augmenting paper with technology. 
 
-* Research gap: Lack of a framework 
-We therefore propose to rethink the design space of paper products.
-
+# Research gap: Lack of a framework 
+We propose to rethink the design space of paper products along the lines of utility [Utility of Human-Computer Interactions, Toomim et al.]. We apply [Utility of Human-Computer Interactions, Toomim et al.]'s evaluation framework to the specific domain of paper to quantitatively determine the strengths and weaknesses of different products, and in turn reveal opportunities for further research and design guidelines in digitally-augmented paper technologies. 
 
 * Utility
 * Paper objectives
