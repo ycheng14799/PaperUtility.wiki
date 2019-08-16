@@ -96,6 +96,11 @@ Each survey consisted of an instructions page that introduces the participant to
 
 We chose to collect user preferences via pairwise comparisons instead of Likert scales because for several of our attributes, the meaning of different values on the Likert scale is highly ambiguous. For instance, the exact meaning of a difference between a score of 5 or a score of 6 is in many cases opaque. A pairwise comparison, by contrast, is less ambiguous. Likewise, the number of products that our participants have to evaluate against each other is non-trivial. We anticipated that it would be easier for the participant to discriminate between two products than to differentiate among all the products at once and to place them on an interval scale. Several prior studies have demonstrated the failings of Likert scales in providing accurate results and the advantages of using pairwise comparisons for determining user preference instead [INCLUDE CITATION]. 
 
+Fig. Screen captures of the Mechanical Turk Survey
+![MTurk Intro](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SurveyScreenshots/MTurkScreen.png?token=AIPBII7OEJQUOF5F5UXTLG25L5ZMI)
+![Survey Intro](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SurveyScreenshots/SurveyIntro.png?token=AIPBII7GA63QROMFPAPKYVS5L5ZMQ)
+![Compare Screen](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SurveyScreenshots/compareScreen.png?token=AIPBIIYBYLRAF5PWZSDVBQK5L5ZMY)
+
 ### Recruiting Participants
 Participants found our experiment on Mechanical Turk as a HIT. We restricted participants to Mechanical Turk workers with a greater than 95% approval rating, who were also located in the United States. Workers were provided with a short description of our study objectives and of the task (i.e. number of questions in the survey). Workers were compensated $0.1 for each task they complete. 
 
@@ -110,7 +115,7 @@ We wanted to assign a single numerical value to a particular product's relative 
 To evaluate whether our Bradley-Terry scale values describe the pair-wise comparisons well, we performed a statistical hypothesis test. We assumed the following as our null hypothesis: the difference between the predicted probabilities of our model and the actual probabilities equals to 0. We designated a significance level of 0.05. After calculating p-values using a z-statistic, we found that all of our p-values were greater than 0.05, hence our null hypothesis holds true. We took the statistical validation of our null hypothesis to mean that the Bradley-Terry model we optimized for fits our data well.
 
 ## Findings: Strengths and Weaknesses of Common Paper Products
-We examined the Bradley-Terry values we obtained through the lens of novel interface and interaction design. We firstly wanted to identify the aspects of different paper products that should be preserved when building new augmented paper prototypes. Secondly, we wanted to identify the aspects of different paper products that are weaker. The weaknesses of different paper products represent concrete opportunities for further research and innovation. 
+We examined the Bradley-Terry values we obtained through the lens of novel interface and interaction design. We firstly wanted to identify the aspects of different paper products that should be preserved when building new augmented paper prototypes. Secondly, we wanted to identify the weaker aspects of different paper products. The weaknesses of different paper products represent concrete opportunities for further research and innovation. 
 
 # Design Considerations
 
