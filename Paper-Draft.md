@@ -43,28 +43,28 @@ Figure. Design space of augmented paper. We identified 20 attributes that togeth
 #### Interaction
 **Range of Content Input:** This dimension refers to the number of different user input modes a product can have. 
 ##### Information Navigation
-**Information Exploration:** This dimension refers to the ability to view, examine, and understand an information space. 
-**Information Organization:** This dimension refers to the ability to rearrange the presented information into an ordered format.
-**Information Findability:** This dimension refers to the ability to locate a specific piece of information contained within an information space. 
-**Physical Manipulation:** This dimension refers to the ability to interact with a physical product in a meaningful manner.
-**Collaboration:** This dimension refers to the ability to use the same device or product with others to accomplish a task. 
+**Information Exploration:** This dimension refers to the ability to view, examine, and understand an information space.<br> 
+**Information Organization:** This dimension refers to the ability to rearrange the presented information into an ordered format.<br>
+**Information Findability:** This dimension refers to the ability to locate a specific piece of information contained within an information space.<br>
+**Physical Manipulation:** This dimension refers to the ability to interact with a physical product in a meaningful manner.<br>
+**Collaboration:** This dimension refers to the ability to use the same device or product with others to accomplish a task.<br> 
 **Feedback:** This dimension refers to the ability to respond to user actions in a meaningful manner.
 #### User 
-**Personalization:** This dimension refers to the ability to change part(s) of a product to match user preferences. 
-**Privacy:** This dimension refers to the degree to which the user of a particular product is able to control their personal information flow. 
-**Security:** This dimension refers to the ability to ensure safety from theft, damage, or misuse.
+**Personalization:** This dimension refers to the ability to change part(s) of a product to match user preferences.<br> 
+**Privacy:** This dimension refers to the degree to which the user of a particular product is able to control their personal information flow.<br>
+**Security:** This dimension refers to the ability to ensure safety from theft, damage, or misuse.<br>
 **Accessibility:** This dimension refers to the ability to accommodate different users with a wide variety of characteristics, backgrounds, physical or mental abilities, or needs.
 ### Interface 
 #### Intrinsic Properties 
-**Cost:** The amount that has to be paid or spent to buy or obtain something.
-**Information Volume:** Information volume refers to the amount of information that a product can contain.
-**Information Variety:** This dimension refers to the number of content forms (i.e. text, video) employed in the presentation of information in a system. 
+**Cost:** The amount that has to be paid or spent to buy or obtain something.<br>
+**Information Volume:** Information volume refers to the amount of information that a product can contain.<br>
+**Information Variety:** This dimension refers to the number of content forms (i.e. text, video) employed in the presentation of information in a system.<br>
 **Physical Reconfigurability:** This dimension refers to the ability to be shaped into different physical forms.
 #### Digitally Extended Properties
 **Ease of Digitalization:** Ease of digitalization is a measure of how efficiently data can be transformed from its original capture format (i.e. handwriting) to a digitally interpretable or processable form. 
 ### Context
-**Spatiality:** This dimension refers to the quality of being associated with space or an arrangement (location, position, direciton) in space.
-**Temporality:** This dimension refers to the quality of being associated with time or an arrangement in time. 
+**Spatiality:** This dimension refers to the quality of being associated with space or an arrangement (location, position, direciton) in space.<br>
+**Temporality:** This dimension refers to the quality of being associated with time or an arrangement in time.<br>
 **Environment:** This dimension refers to the quality of being associated with an environment.
 
 # Phase 3: Crowd-sourcing 
