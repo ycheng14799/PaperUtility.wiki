@@ -126,7 +126,7 @@ Fig. Attribute performance of each paper product
 ![Radar](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/radarCrop.png?token=AIPBII77UF7MSTG7VNT6PQS5L57JE)<br>
 
 Fig. Comparing the attribute performance metrics calculated from crowd-source results and the distribution of work over attributes per product from literature review
-![Crowd-source versus Literature](https://raw.githubusercontent.com/ycheng14799/PaperUtility/master/SeabornGraphs/radarLit.png?token=AIPBII4HHBFEK3FL3HJZCG25L6IBK)
+
 # How to use the conceptual framework
 
 # Discussion & Future Work 
