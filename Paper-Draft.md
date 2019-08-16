@@ -14,8 +14,14 @@
 * Continued usage of paper
 * Augmented reality: Bridging the physical and digital 
 * Utility
+# Evaluating the Utility of Augmented Paper
+We aimed to define a framework for evaluating the utility of augmented paper technologies. Our first objective was to identify the uses of paper products in an everyday context, to determine user preferences and needs. Secondly, we wanted to reveal how past research in HCI has addressed these needs via computer augmentation, and to distill a framework consisting of the different dimensions in which paper can be enhanced with technology. Lastly, we wanted to quantitatively evaluate the performance of common paper products using our framework to identify opportunities for future research. We achieved out objectives by carrying out our research in three phases: 
+1. We conducted a semi-structured workshop inquiring about participant's daily interactions with paper products. 
+2. We performed a systematic literature review of articles in the top HCI conference proceedings and journals which proposed augmented paper prototypes 
+3. We use Amazon's Mechanical Turk platform to quantitatively evaluate 12 paper products using our framework. 
+
 # Phase 1: Workshop 
-Identification of paper products, understanding user expectations 
+
 ## Method
 
 ## Findings
