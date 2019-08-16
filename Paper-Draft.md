@@ -119,8 +119,8 @@ Figure. Design space of augmented paper. We identified 20 attributes that togeth
 
 **Temporality:** This dimension refers to the quality of being associated with time or an arrangement in time.<br>
 * **Example:** <br>
-**Environment:** This di
-mension refers to the quality of being associated with an environment.
+
+**Environment:** This dimension refers to the quality of being associated with an environment.
 * **Example:** <br>
 
 
