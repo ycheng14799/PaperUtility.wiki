@@ -1,5 +1,5 @@
 # Project
-[ ] Follow up user study on user expectations of paper utility. Determine the ideal level of utility of paper products at each attribute. 
+- [ ] Follow up user study on user expectations of paper utility. Determine the ideal level of utility of paper products at each attribute. 
 [ ] Determine design opportunities that have already been explored. Provide examples from previous literature of AR improving the utility of paper products. 
 [ ] Determine design opportunities that have not yet been explored. Envision designs that could be presented. Either achieve via a simple summary table or conduct a design workshop (Invite 3 people with AR design and implementation experiences, identify one under-explored attribute per product, come up with a design for each with a design sketch and a textual description) 
 [ ] Compile a study workflow. For each phase, specify the research question addressed, the activity conducted, the key findings, and how it transitions to the next phase.
